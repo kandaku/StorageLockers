@@ -1,0 +1,20 @@
+{
+  "name": "storage-lockers-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18.0" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "db:init": "node --env-file-if-exists=.env init-db.js",
+    "db:demo": "node --env-file-if-exists=.env init-db.js --demo"
+  },
+  "dependencies": {
+    "ajv": "8.17.1",
+    "ajv-formats": "3.0.1",
+    "cors": "2.8.6",
+    "express": "5.3.0",
+    "pg": "8.23.1",
+    "swagger-ui-express": "5.0.1"
+  }
+}
